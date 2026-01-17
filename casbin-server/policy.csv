@@ -1,0 +1,15 @@
+p, admin, document, read
+p, admin, document, write
+p, admin, document, delete
+p, admin, document, share
+p, manager, document, read
+p, manager, document, write
+p, manager, document, share
+p, editor, document, read
+p, editor, document, write
+p, viewer, document, read
+
+g, alice, admin
+g, bob, manager
+g, charlie, editor
+g, david, viewer
