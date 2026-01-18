@@ -8,7 +8,6 @@ p, manager, document, share
 p, editor, document, read
 p, editor, document, write
 p, viewer, document, read
-
 g, alice, admin
 g, bob, manager
 g, charlie, editor
